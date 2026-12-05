@@ -3,23 +3,12 @@
 [![Java 21+](https://img.shields.io/badge/Java-21%2B-blue)](https://openjdk.org/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-green)](LICENSE)
 
-A catalog of Jakarta-annotated test fixtures. Each shape is written in four styles, so the Paramichha
-generators are tested against every way people write a class.
+A Java fixture catalog for exercising Jakarta Validation with records, Lombok classes,
+all-args constructors and JavaBeans.
 
 - **[DataFactory](https://github.com/smmakvana/paramichha-datafactory)** and
   **[TestKit](https://github.com/smmakvana/paramichha-testkit)** use these fixtures as their test data.
 - **[docs/COVERAGE.md](docs/COVERAGE.md)** lists every package: its description, its class count, and which styles it covers.
-
-## The Paramichha libraries
-
-| Library | What it does | Maven coordinates |
-|---|---|---|
-| [paramichha-dev](https://github.com/smmakvana/paramichha-dev) | Parent POM: Java 21, shared versions, release setup | `com.paramichha:paramichha-dev` |
-| [paramichha-utils](https://github.com/smmakvana/paramichha-utils) | Dependency-free helpers: seeds, naming, token templates, guards | `com.paramichha:paramichha-utils` |
-| [datafactory-catalog](https://github.com/smmakvana/datafactory-catalog) | Test fixtures: annotated classes in four styles | `com.paramichha:datafactory-catalog` (test scope) |
-| [DataFactory](https://github.com/smmakvana/paramichha-datafactory) | Generates valid and invalid test data from Jakarta validation annotations | `com.paramichha:datafactory` (test scope) |
-| [TestKit](https://github.com/smmakvana/paramichha-testkit) | Generates JUnit 5 tests for a class, using DataFactory for the data | `com.paramichha:testkit` |
-| [TestBuddy](https://github.com/smmakvana/paramichha-testbuddy) | IntelliJ IDEA plugin that runs TestKit from the IDE (Free and Pro) | JetBrains Marketplace |
 
 ## Install
 
